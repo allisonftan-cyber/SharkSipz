@@ -1,0 +1,6 @@
+{
+  "name": "Sharksipz",
+  "description": "An interactive mobile prototype connecting CSULB students with Long Beach study cafes and giving local cafe owners tools to grow student regulars.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

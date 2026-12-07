@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --color-cream: #FCF5E8;
+  --color-cream-deep: #F4EBDA;
+  --color-navy: #16467A;
+  --color-navy-dark: #10355F;
+  --color-navy-soft: #436C98;
+  --color-sky-tint: #D4EBF4;
+  --color-ice: #E4EEF7;
+  --color-ice-strong: #D7E5F2;
+  --color-ocean: #4799AC;
+  --color-muted: #5B6470;
+  --color-taupe-card: #D8D1C9;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: var(--font-sans);
+    background-color: #EFE9DE;
+    color: #16467A;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overscroll-behavior: none;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (max-width: 639px) {
+  html,
+  body,
+  #root {
+    background-color: #FCF5E8;
+  }
+}
